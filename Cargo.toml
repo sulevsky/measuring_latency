@@ -1,0 +1,22 @@
+[package]
+name = "measuring_latency"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4.12.1"
+anyhow = "1.0.100"
+clap = { version = "4.5.54", features = ["derive"] }
+reqwest = "0.13.1"
+tokio = { version = "1.49.0", features = ["full"] }
+tracing = {version = "*", features = ["log"]}
+env_logger = "*"
+
+[[bin]]
+name = "server"
+path = "src/bin/server.rs"
+
+[[bin]]
+name = "client"
+path = "src/bin/client.rs"
+
