@@ -21,3 +21,6 @@ terraform.tfstate.backup
 
 # venv
 .venv
+
+# Mac OS
+.DS_Store
